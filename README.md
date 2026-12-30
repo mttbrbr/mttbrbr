@@ -12,13 +12,6 @@ MSc student in Aeronautical Engineering at Politecnico di Milano. I work on CFD,
 - [dust-wind-farm](https://github.com/mttbrbr/dust-wind-farm): 50-turbine wind farm case study with the DUST vortex solver, in progress
 - [Metix](https://metix.mttbrbr.com): layer-first polyhedral mesher for OpenFOAM, in development
 
-## Machine learning for fluid dynamics
-
-- [deep-surrogate-von-karman](https://github.com/mttbrbr/deep-surrogate-von-karman): parametric PINN for vortex streets across a range of Reynolds numbers
-- [pinn-von-karman-flow](https://github.com/mttbrbr/pinn-von-karman-flow): physics-informed neural network for the flow around a cylinder
-- [graph-neural-network](https://github.com/mttbrbr/graph-neural-network): MeshGraphNet for the flow around airfoils
-- [fourier-neural-operator-cfd](https://github.com/mttbrbr/fourier-neural-operator-cfd): Fourier Neural Operator experiments, from advection to CFD
-
 ## Apps and games
 
 - [orma](https://github.com/mttbrbr/orma): minimal GPS running tracker, with no accounts and no data collection
