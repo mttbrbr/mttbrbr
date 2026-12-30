@@ -9,6 +9,7 @@ MSc student in Aeronautical Engineering at Politecnico di Milano. I work on CFD,
 - [nova](https://github.com/mttbrbr/nova): open-source workbench to design and analyze propellers and rotors
 - [curvature-correction](https://github.com/mttbrbr/curvature-correction): rotation and curvature corrections for OpenFOAM turbulence models
 - [single-actuator-line](https://github.com/mttbrbr/single-actuator-line): actuator-line OpenFOAM case of the NREL Phase VI wind turbine
+- [dust-wind-farm](https://github.com/mttbrbr/dust-wind-farm): 50-turbine wind farm case study with the DUST vortex solver, in progress
 - [Metix](https://metix.mttbrbr.com): layer-first polyhedral mesher for OpenFOAM, in development
 
 ## Machine learning for fluid dynamics
