@@ -9,7 +9,6 @@ MSc student in Aeronautical Engineering at Politecnico di Milano. I work on CFD,
 - [nova](https://github.com/mttbrbr/nova): open-source workbench to design and analyze propellers and rotors
 - [curvature-correction](https://github.com/mttbrbr/curvature-correction): rotation and curvature corrections for OpenFOAM turbulence models
 - [single-actuator-line](https://github.com/mttbrbr/single-actuator-line): actuator-line OpenFOAM case of the NREL Phase VI wind turbine
-- [openfoam-lucchini-wall-function](https://github.com/mttbrbr/openfoam-lucchini-wall-function): OpenFOAM wall function based on Luchini's pressure-gradient-corrected log law
 - [Metix](https://metix.mttbrbr.com): layer-first polyhedral mesher for OpenFOAM, in development
 
 ## Machine learning for fluid dynamics
